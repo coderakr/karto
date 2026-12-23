@@ -5,11 +5,11 @@
   "main": "index.js",
   "scripts": {
     "dev": "tsx watch src/index.ts",
-    "build": "tsc",
+    "build": "tsc -p tsconfig.build.json",
     "start": "node dist/index.js",
     "typecheck": "tsc --noEmit",
-    "db:generate": "drizzle-kit generate:pg --schema ./src/db/schema.ts --out ./src/db/migrations",
-    "db:migrate": "drizzle-kit migrate:pg --schema ./src/db/schema.ts --out ./src/db/migrations"
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate"
   },
   "keywords": [],
   "author": "",
